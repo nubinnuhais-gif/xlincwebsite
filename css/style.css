@@ -408,3 +408,6 @@ h3{font-size:1.75rem;line-height:1.15}
 @media(min-width:1101px) and (max-height:760px){.hero{padding:28px 0 36px;min-height:0}.hero h1{font-size:clamp(46px,6vw,78px);margin-bottom:12px}.hero .lead{margin-bottom:18px;font-size:17px}.chips{margin-top:14px}}
 @media(min-width:1101px) and (max-height:640px){.hero h1{font-size:clamp(40px,5vw,62px)}.hero .eyebrow{margin-bottom:6px}}
 @media(max-width:900px){.xv{height:clamp(340px,58vw,440px)}}
+/* v45: wider desktop layout, less empty side margin and vertical gap */
+@media(min-width:1280px){.wrap,.hero>.wrap,.sgrid2{width:min(1640px,94%)}}
+@media(min-width:1100px){section{padding:88px 0}.stats{padding:0}.manifesto{padding:80px 0}}

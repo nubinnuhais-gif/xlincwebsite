@@ -12,7 +12,7 @@ def head(title,desc,path,extra=""):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="https://www.x-linc.com/assets/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Cormorant+Garamond:wght@500;600;700&family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=44">{extra}</head><body>
+<link rel="stylesheet" href="/css/style.css?v=45">{extra}</head><body>
 <div class="progress" aria-hidden="true"><i></i></div>
 <canvas id="bg" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +36,7 @@ def nav(home):
 FOOT=f'''<footer id="contact"><div class="wrap"><div class="foot"><div><a class="logo" href="/"><img class="mark" src="/assets/mark-64.png" srcset="/assets/mark-64.png 1x,/assets/mark-192.png 3x" alt="" width="38" height="38"><span class="wm">X-Linc</span></a><p style="color:var(--muted);margin-top:14px;max-width:420px">A trading simulator for practice and learning, with live market prices. To get an account, ask your administrator for an access code.</p></div>
 <nav aria-label="Footer"><a href="/#features">Features</a><a href="/#markets">Markets</a><a href="/#faq">FAQ</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/risk/">Risk</a></nav></div>
 <p class="disc" role="note">{DISC}</p><p class="copy">© 2026 X-LINC</p></div></footer>
-<script src="/js/main.js?v=44" defer></script></body></html>'''
+<script src="/js/main.js?v=45" defer></script></body></html>'''
 def ic(p): return f'<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg></div>'
 feats=[("Buy and Sell by lot","Choose 0.01 to 0.10 lots and trade with margin and leverage, all simulated.",'<path d="M7 17V7M7 7l-3 3M7 7l3 3M17 7v10M17 17l-3-3M17 17l3-3"/>'),
 ("Market and limit orders","Instant market execution, or set a limit price on the chart.",'<path d="M4 20V4M4 16h16M8 12l3-3 3 2 5-5"/>'),
