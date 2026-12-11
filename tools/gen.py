@@ -7,12 +7,12 @@ def head(title,desc,path,extra=""):
 <html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}">
 <meta name="theme-color" content="#050706"><link rel="canonical" href="https://www.x-linc.com{path}">
-<link rel="icon" href="/assets/mark-64.png" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="X-LINC"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="https://www.x-linc.com{path}"><meta property="og:image" content="https://www.x-linc.com/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="https://www.x-linc.com/assets/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=46">{extra}</head><body>
+<link rel="stylesheet" href="/css/style.css?v=47">{extra}</head><body>
 <div class="progress" aria-hidden="true"><i></i></div>
 <canvas id="bg" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,7 +22,7 @@ def nav(home):
     p="" if home else "/"
     a=lambda h,t:f'<a href="{p}#{h}">{t}</a>'
     dd=lambda t,items:f'<div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false">{t}{CH}</button><div class="menu">'+"".join(a(h,x) for h,x in items)+'</div></div>'
-    return f'''<header class="nav"><div class="wrap nav-in"><a class="logo" href="/" aria-label="X-LINC home"><img class="mark" src="/assets/mark-64.png" srcset="/assets/mark-64.png 1x,/assets/mark-192.png 3x" alt="" width="38" height="38"><span class="wm">X-Linc</span></a>
+    return f'''<header class="nav"><div class="wrap nav-in"><a class="logo" href="/" aria-label="X-LINC home"><img class="lockup" src="/assets/logo-horizontal.svg" alt="X-Linc" width="204" height="34"></a>
 <nav class="links" id="links" aria-label="Main"><a class="on" href="/">Home</a>
 {dd("Platform",[("features","Dashboard"),("features","Chart"),("features","Trades"),("wallet","Wallet")])}
 {dd("Markets",[("markets","Forex"),("markets","Stocks"),("markets","Indices")])}
@@ -33,10 +33,10 @@ def nav(home):
 <div class="nav-cta"><a class="btn btn-secondary btn-sm" href="{APP}">Login</a><a class="btn btn-primary btn-sm" href="{APP}">Get Started</a></div>
 <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
 '''
-FOOT=f'''<footer id="contact"><div class="wrap"><div class="foot"><div><a class="logo" href="/"><img class="mark" src="/assets/mark-64.png" srcset="/assets/mark-64.png 1x,/assets/mark-192.png 3x" alt="" width="38" height="38"><span class="wm">X-Linc</span></a><p style="color:var(--muted);margin-top:14px;max-width:420px">A trading simulator for practice and learning, with live market prices. To get an account, ask your administrator for an access code.</p></div>
+FOOT=f'''<footer id="contact"><div class="wrap"><div class="foot"><div><a class="logo" href="/"><img class="lockup" src="/assets/logo-horizontal.svg" alt="X-Linc" width="204" height="34"></a><p style="color:var(--muted);margin-top:14px;max-width:420px">A trading simulator for practice and learning, with live market prices. To get an account, ask your administrator for an access code.</p></div>
 <nav aria-label="Footer"><a href="/#features">Features</a><a href="/#markets">Markets</a><a href="/#faq">FAQ</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/risk/">Risk</a></nav></div>
 <p class="disc" role="note">{DISC}</p><p class="copy">© 2026 X-LINC</p></div></footer>
-<script src="/js/main.js?v=46" defer></script></body></html>'''
+<script src="/js/main.js?v=47" defer></script></body></html>'''
 def ic(p): return f'<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg></div>'
 feats=[("Buy and Sell by lot","Choose 0.01 to 0.10 lots and trade with margin and leverage, all simulated.",'<path d="M7 17V7M7 7l-3 3M7 7l3 3M17 7v10M17 17l-3-3M17 17l3-3"/>'),
 ("Market and limit orders","Instant market execution, or set a limit price on the chart.",'<path d="M4 20V4M4 16h16M8 12l3-3 3 2 5-5"/>'),
@@ -63,7 +63,7 @@ SHIELD=ic('<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l
 sch="".join(f'<article class="glass lift card rv">{SHIELD}<h3 style="font-size:17px">{t}</h3><p style="font-size:15px">{d}</p></article>' for t,d in sec)
 faq=[("Is this real money?","No. X-LINC is a simulator; every balance is virtual and nothing can be withdrawn as real money."),("What is a lot?","The trade size. X-LINC allows 0.01 to 0.10 lots per position."),("What is the difference between market and limit?","Market opens now at the live price; a limit order waits until the price reaches your level."),("What is a stop-out?","A position is closed automatically when its loss reaches the margin it holds."),("Where do prices come from?","Public market data (Binance and Yahoo Finance). Data can be delayed and is not a licensed feed."),("How do I get an account?","Accounts are created by an admin. Ask your admin for an access code."),("Can I lose real money?","No. Real-world leveraged trading carries a high risk of loss."),("Is this financial advice?","No. It is for education and practice only.")]
 fq="".join(f'<details class="glass rv"><summary>{q}</summary><p>{a}</p></details>' for q,a in faq)
-ld=json.dumps([{"@context":"https://schema.org","@type":"Organization","name":"X-LINC","url":"https://www.x-linc.com/","logo":"https://www.x-linc.com/assets/logo-full.png"},
+ld=json.dumps([{"@context":"https://schema.org","@type":"Organization","name":"X-LINC","url":"https://www.x-linc.com/","logo":"https://www.x-linc.com/assets/icon-wings-512.png"},
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faq]}])
 DONUT='<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="34" fill="none" stroke="#9feeb4" stroke-width="14" stroke-dasharray="90 124"/><circle cx="50" cy="50" r="34" fill="none" stroke="#1f9f78" stroke-width="14" stroke-dasharray="60 154" stroke-dashoffset="-90"/><circle cx="50" cy="50" r="34" fill="none" stroke="#4fdcab" stroke-width="14" stroke-dasharray="63 151" stroke-dashoffset="-150"/></svg>'
 def ring(pct,c):

@@ -441,3 +441,8 @@ h3{font-size:1.3rem;font-weight:600;letter-spacing:-.02em}
 .logo .mark,img.mark{filter:drop-shadow(0 0 10px rgba(79,220,171,.6))}
 section:nth-of-type(odd)>.wrap::before{content:"";position:absolute;left:50%;top:-40px;width:min(900px,90%);height:300px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(79,220,171,.1),transparent);pointer-events:none;z-index:-1}
 section>.wrap{position:relative}
+
+/* v47: new platform logo (winged emblem + wordmark as one SVG) */
+.logo .lockup{height:34px;width:auto;display:block;border-radius:0;background:none;filter:drop-shadow(0 0 12px rgba(79,220,171,.45))}
+.foot .logo .lockup{height:40px}
+@media(max-width:560px){.logo .lockup{height:26px}}
