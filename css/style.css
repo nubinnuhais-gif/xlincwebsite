@@ -446,3 +446,8 @@ section>.wrap{position:relative}
 .logo .lockup{height:34px;width:auto;display:block;border-radius:0;background:none;filter:drop-shadow(0 0 12px rgba(79,220,171,.45))}
 .foot .logo .lockup{height:40px}
 @media(max-width:560px){.logo .lockup{height:26px}}
+
+/* v48: emblem only */
+.logo .lockup{height:46px;width:auto}
+.foot .logo .lockup{height:54px}
+@media(max-width:560px){.logo .lockup{height:36px}}

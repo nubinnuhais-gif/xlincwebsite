@@ -12,7 +12,7 @@ def head(title,desc,path,extra=""):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="https://www.x-linc.com/assets/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=47">{extra}</head><body>
+<link rel="stylesheet" href="/css/style.css?v=48">{extra}</head><body>
 <div class="progress" aria-hidden="true"><i></i></div>
 <canvas id="bg" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,7 +22,7 @@ def nav(home):
     p="" if home else "/"
     a=lambda h,t:f'<a href="{p}#{h}">{t}</a>'
     dd=lambda t,items:f'<div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false">{t}{CH}</button><div class="menu">'+"".join(a(h,x) for h,x in items)+'</div></div>'
-    return f'''<header class="nav"><div class="wrap nav-in"><a class="logo" href="/" aria-label="X-LINC home"><img class="lockup" src="/assets/logo-horizontal.svg" alt="X-Linc" width="204" height="34"></a>
+    return f'''<header class="nav"><div class="wrap nav-in"><a class="logo" href="/" aria-label="X-LINC home"><img class="lockup" src="/assets/logo-mark.svg" alt="X-Linc" width="110" height="46"></a>
 <nav class="links" id="links" aria-label="Main"><a class="on" href="/">Home</a>
 {dd("Platform",[("features","Dashboard"),("features","Chart"),("features","Trades"),("wallet","Wallet")])}
 {dd("Markets",[("markets","Forex"),("markets","Stocks"),("markets","Indices")])}
@@ -33,10 +33,10 @@ def nav(home):
 <div class="nav-cta"><a class="btn btn-secondary btn-sm" href="{APP}">Login</a><a class="btn btn-primary btn-sm" href="{APP}">Get Started</a></div>
 <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
 '''
-FOOT=f'''<footer id="contact"><div class="wrap"><div class="foot"><div><a class="logo" href="/"><img class="lockup" src="/assets/logo-horizontal.svg" alt="X-Linc" width="204" height="34"></a><p style="color:var(--muted);margin-top:14px;max-width:420px">A trading simulator for practice and learning, with live market prices. To get an account, ask your administrator for an access code.</p></div>
+FOOT=f'''<footer id="contact"><div class="wrap"><div class="foot"><div><a class="logo" href="/"><img class="lockup" src="/assets/logo-mark.svg" alt="X-Linc" width="110" height="46"></a><p style="color:var(--muted);margin-top:14px;max-width:420px">A trading simulator for practice and learning, with live market prices. To get an account, ask your administrator for an access code.</p></div>
 <nav aria-label="Footer"><a href="/#features">Features</a><a href="/#markets">Markets</a><a href="/#faq">FAQ</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/risk/">Risk</a></nav></div>
 <p class="disc" role="note">{DISC}</p><p class="copy">© 2026 X-LINC</p></div></footer>
-<script src="/js/main.js?v=47" defer></script></body></html>'''
+<script src="/js/main.js?v=48" defer></script></body></html>'''
 def ic(p): return f'<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg></div>'
 feats=[("Buy and Sell by lot","Choose 0.01 to 0.10 lots and trade with margin and leverage, all simulated.",'<path d="M7 17V7M7 7l-3 3M7 7l3 3M17 7v10M17 17l-3-3M17 17l3-3"/>'),
 ("Market and limit orders","Instant market execution, or set a limit price on the chart.",'<path d="M4 20V4M4 16h16M8 12l3-3 3 2 5-5"/>'),
